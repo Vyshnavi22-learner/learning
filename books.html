@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <link rel="stylesheet" href="style.css">
+     <title>MyLibrary - Books</title>
+</head>
+<body>
+<nav class="nav">
+<h2 class="l">MyLibrary</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="books.html">Books</a></li>
+<li><a href="issued.html">Issued Books</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login / Signup</a></li>
+</ul>
+</nav>
+<h1>Books Available</h1>
+<div class="b">
+  <h3>1984-The Mystery</h3>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj-Kq5WDof4jBY2qYNVFyY70zv_T98h9FP6w&s.jpg" width="65px" height="55px">
+  <p>Author:George Orwell</p>
+  <p id="s1">Status:Available</p>
+  <button  onclick="issue1()">Issue Book</button>
+</div>
+<div class="b">
+  <h3>The Alchemist</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR024Oa16Ipvin7Jbo8F8vwt6jDr7fiRX5jkw&s.jpg" width="65px" height="55px">
+  <p>Author: Paulo Coelho</p>
+  <p id="s2">Status:Available</p>
+  <button onclick="issue2()">Issue Book</button>
+
+</div>
+
+</div>
+<script src="books.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+body{
+    background-image:url("https://cdn.prod.website-files.com/65fabbf8f7f7323a634a308c/6697a8662e63dfe68b424df5_Group%201171275865.png");
+    background-repeat:no-repeat;
+    background-size:cover;
+    margin: 0;
+    min-height:100vh;
+    font-family:Arial, sans-serif;
+}
+
+.nav{
+    background-color:darkgoldenrod;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+.l{
+    color:white;
+    margin:0;
+}
+
+.nav ul{
+    list-style:none;
+    display:flex;
+    margin:0;
+    padding:0;
+}
+
+.nav ul li{
+    margin-left:20px;
+    padding:3px;
+}
+
+.nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+h1{
+    text-align:center;
+    margin-top:40px;
+    color:white;
+}
+
+h2{
+    text-align:center;
+    color:white;
+}
+
+p{
+    text-align:center;
+    color:white;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+    text-align:center;
+}
+
+.b{
+    background-color: white;
+    width:300px;
+    margin:20px auto;
+    padding:15px;
+    border-radius:5px;
+    box-shadow:0 0 5px gray;
+    text-align:center;
+}
+
+.is{
+    background-color: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px gray;
+    text-align: center;
+}
+
+button{
+    background-color:#4a63e7;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+form {
+    background-color: white;
+    width:300px;
+    margin:30px auto;
+    padding:20px;
+    border-radius:5px;
+    box-shadow:0 0 5px gray;
+}
+
+input, textarea{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+}
+
+footer{
+    background-color: darkgoldenrod;
+    color:white;
+    text-align:center;
+    padding:5px;
+    margin-top:auto;
+}
+
+#s1, #s2, #s3{
+    color:black;
+}
